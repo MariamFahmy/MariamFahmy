@@ -9,7 +9,7 @@ Repository: https://github.com/MariamFahmy/Animal-Behaviours-Art-Installation
 [![image](https://github.com/user-attachments/assets/230b8bc3-c1e8-4ad8-9d3c-67a3db4dbc65)](https://www.youtube.com/watch?v=5ffYF04aLOg&list=PLPK_4N_fmojLwylkSFc_sVg_OxE9J8pT0&index=5)
 
 ## [Python: Pixel-Art Shader](https://github.com/MariamFahmy/pixel-art-shader)
-Demo: https://www.youtube.com/watch?v=33y9JV2fO6A
+Demo: https://www.youtube.com/watch?v=33y9JV2fO6A Repository: https://github.com/MariamFahmy/pixel-art-shader
 
 ![image](https://github.com/MariamFahmy/MariamFahmy/assets/51763380/79e44059-f0b4-4301-b23f-3645256a20b6)
 
