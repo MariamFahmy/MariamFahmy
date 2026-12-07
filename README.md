@@ -13,9 +13,11 @@ Repository: https://github.com/MariamFahmy/Sprite-Flight
 
 <img width="571" height="319" alt="image" src="https://github.com/user-attachments/assets/bec02427-577d-492b-b709-33cb32d4f067" />
 
-## [C++ Game: Saving the Mushroom Kingdom (Group Project)](https://davechurchill.ca/code/4300projects/2025/saving-the-mushroom-kingdom/index.html)
-Link: https://davechurchill.ca/code/4300projects/2025/saving-the-mushroom-kingdom/index.html
-[![image](https://github.com/user-attachments/assets/230b8bc3-c1e8-4ad8-9d3c-67a3db4dbc65)](https://davechurchill.ca/code/4300projects/2025/saving-the-mushroom-kingdom/index.html)
+## [C++ Game: Saving the Mushroom Kingdom (Group Project)](https://youtu.be/MVGf4mX7b24?si=qODRIs271cDH6X-Z)
+Link: https://davechurchill.ca/code/games/2025/saving-the-mushroom-kingdom/
+
+Trailer: https://youtu.be/MVGf4mX7b24?si=qODRIs271cDH6X-Z
+[![image](https://github.com/user-attachments/assets/230b8bc3-c1e8-4ad8-9d3c-67a3db4dbc65)](https://youtu.be/MVGf4mX7b24?si=qODRIs271cDH6X-Z)
 
 ## [Game AI + JavaScript: Animal Behaviours Three.js Art Installation](https://animal-behaviours.vercel.app/)
 Link: https://animal-behaviours.vercel.app/
