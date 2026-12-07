@@ -13,17 +13,21 @@ Repository: https://github.com/MariamFahmy/Sprite-Flight
 
 <img width="571" height="319" alt="image" src="https://github.com/user-attachments/assets/bec02427-577d-492b-b709-33cb32d4f067" />
 
-## [Game AI + JavaScript: Animal Behaviours Three.js Art Installation](https://animal-behaviours.vercel.app/)
-Link: https://animal-behaviours.vercel.app/
-Repository: https://github.com/MariamFahmy/Animal-Behaviours-Art-Installation
-[![image](https://github.com/MariamFahmy/MariamFahmy/assets/51763380/6d56ffb4-644b-4306-bf0d-f80e6d41093b)](https://animal-behaviours.vercel.app/)
-
 ## [C++ Game: Saving the Mushroom Kingdom (Group Project)](https://davechurchill.ca/code/4300projects/2025/saving-the-mushroom-kingdom/index.html)
 Link: https://davechurchill.ca/code/4300projects/2025/saving-the-mushroom-kingdom/index.html
 [![image](https://github.com/user-attachments/assets/230b8bc3-c1e8-4ad8-9d3c-67a3db4dbc65)](https://davechurchill.ca/code/4300projects/2025/saving-the-mushroom-kingdom/index.html)
 
+## [Game AI + JavaScript: Animal Behaviours Three.js Art Installation](https://animal-behaviours.vercel.app/)
+Link: https://animal-behaviours.vercel.app/
+
+Repository: https://github.com/MariamFahmy/Animal-Behaviours-Art-Installation
+
+[![image](https://github.com/MariamFahmy/MariamFahmy/assets/51763380/6d56ffb4-644b-4306-bf0d-f80e6d41093b)](https://animal-behaviours.vercel.app/)
+
 ## [Python: Pixel-Art Shader](https://github.com/MariamFahmy/pixel-art-shader)
-Demo: https://www.youtube.com/watch?v=33y9JV2fO6A Repository: https://github.com/MariamFahmy/pixel-art-shader
+Demo: https://www.youtube.com/watch?v=33y9JV2fO6A 
+
+Repository: https://github.com/MariamFahmy/pixel-art-shader
 
 ![image](https://github.com/MariamFahmy/MariamFahmy/assets/51763380/79e44059-f0b4-4301-b23f-3645256a20b6)
 
