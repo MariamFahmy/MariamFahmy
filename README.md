@@ -1,6 +1,6 @@
 # Playlist of my projects: https://youtube.com/playlist?list=PLPK_4N_fmojLwylkSFc_sVg_OxE9J8pT0&si=wqwzRAnhWYxXngu4
 
-## [Unity/C#: Santa's Cookie Rush](https://github.com/MariamFahmy/santa-cookie-rush)
+## [Unity/C#: Santa's Cookie Rush (Game Jam Entry)](https://github.com/MariamFahmy/santa-cookie-rush)
 <img width="373" height="414" alt="image" src="https://github.com/user-attachments/assets/662b93de-1070-4cf5-8b2c-bb6b3c7de5e7" />
 
 ## [C++ Game: Saving the Mushroom Kingdom (Group Project)](https://youtu.be/MVGf4mX7b24?si=qODRIs271cDH6X-Z)
