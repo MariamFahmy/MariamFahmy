@@ -6,13 +6,6 @@ Link: https://play.unity.com/en/games/4dc85aa7-063e-4098-907f-0f6b21ea636e/avoid
 Repository: https://github.com/MariamFahmy/Sprite-Flight
 <img width="1301" height="824" alt="image" src="https://github.com/user-attachments/assets/d4e58d58-64dc-4bb3-9327-9c66039947f1" />
 
-## [Unity: Roll-A-Ball](https://play.unity.com/en/games/f502196c-e529-42b3-aa4a-e188ed251feb/roll-a-ball)
-Link: https://play.unity.com/en/games/f502196c-e529-42b3-aa4a-e188ed251feb/roll-a-ball
-
-Repository: https://github.com/MariamFahmy/Roll-a-Ball
-
-<img width="1003" height="774" alt="image" src="https://github.com/user-attachments/assets/21f7eb86-fae0-4872-9047-61c6749ef19b" />
-
 ## [C++ Game: Saving the Mushroom Kingdom (Group Project)](https://youtu.be/MVGf4mX7b24?si=qODRIs271cDH6X-Z)
 Link: https://davechurchill.ca/code/games/2025/saving-the-mushroom-kingdom/
 
