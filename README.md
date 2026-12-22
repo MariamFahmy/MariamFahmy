@@ -12,6 +12,6 @@
 ## [C++ Game: Saving the Mushroom Kingdom (Group Project)](https://youtu.be/MVGf4mX7b24?si=qODRIs271cDH6X-Z)
 [![image](https://github.com/user-attachments/assets/230b8bc3-c1e8-4ad8-9d3c-67a3db4dbc65)](https://youtu.be/MVGf4mX7b24?si=qODRIs271cDH6X-Z)
 
-## [Game AI + JavaScript: Animal Behaviours Three.js Art Installation](https://github.com/MariamFahmy/Animal-Behaviours-Art-Installation))
+## [Game AI + JavaScript: Animal Behaviours Three.js Art Installation](https://github.com/MariamFahmy/Animal-Behaviours-Art-Installation)
 [![image](https://github.com/MariamFahmy/MariamFahmy/assets/51763380/6d56ffb4-644b-4306-bf0d-f80e6d41093b)](https://animal-behaviours.vercel.app/)
 
