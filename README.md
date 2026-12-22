@@ -9,7 +9,7 @@
 ## [Personal Website](https://github.com/MariamFahmy/mariamfahmy.github.io)
 [![image](https://github.com/user-attachments/assets/d6bf503e-f90a-4d9d-a43a-3137148b7799)](https://mariamfahmy.github.io/)
 
-## [C++ Game: Saving the Mushroom Kingdom (Group Project)](https://youtu.be/MVGf4mX7b24?si=qODRIs271cDH6X-Z)
+## [C++ Game: Saving the Mushroom Kingdom (Group Project)](https://youtube.com/playlist?list=PLCeM1OE12x8s&si=hxZoNP2CgQCwn0BQ)
 [![image](https://github.com/user-attachments/assets/230b8bc3-c1e8-4ad8-9d3c-67a3db4dbc65)](https://youtu.be/MVGf4mX7b24?si=qODRIs271cDH6X-Z)
 
 ## [Game AI + JavaScript: Animal Behaviours Three.js Art Installation](https://github.com/MariamFahmy/Animal-Behaviours-Art-Installation)
